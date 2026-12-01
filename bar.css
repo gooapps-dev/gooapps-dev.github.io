@@ -1,0 +1,10 @@
+.gbar{display:flex;align-items:center;gap:12px;max-width:1080px;margin:0 auto;padding:26px 22px}
+.gbar .logo{display:flex;align-items:center;gap:3px;color:#F8F8F2;text-decoration:none;font:700 28px/1 Inter,-apple-system,system-ui,sans-serif;letter-spacing:-.5px}
+.gbar .logo .g{color:#BD93F9}
+.gbar .logo svg{width:20px;height:20px;margin-top:4px}
+.gbar .tabs{margin-left:auto;width:auto;display:flex;gap:6px;background:rgba(40,42,54,.7);border:1px solid #343746;border-radius:999px;padding:4px}
+.gbar .tabs a{color:#9EA3C0;text-decoration:none;font:600 15px/1.2 Inter,-apple-system,system-ui,sans-serif;padding:7px 16px;border-radius:999px;margin:0}
+.gbar .tabs a.on{background:#BD93F9;color:#1E1F29}
+.gbar .tabs a:not(.on):hover{color:#F8F8F2}
+@media(max-width:560px){.gbar .logo{font-size:24px}.gbar .tabs a{padding:6px 12px;font-size:14px}}
+.wrap>.gbar{padding-left:0;padding-right:0}
