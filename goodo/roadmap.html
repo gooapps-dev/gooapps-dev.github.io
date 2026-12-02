@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roadmap – goodo</title>
+<meta name="description" content="What's coming next to goodo: Mac app, Apple Watch and more.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#1E1F29;--card:#282A36;--line:#343746;--fg:#F8F8F2;--mut:#9EA3C0;--acc:#BD93F9;--ok:#50FA7B}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.55 Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}
+main{max-width:760px;margin:0 auto;padding:12px 22px 40px}
+.top{display:flex;align-items:center;gap:14px;margin-bottom:44px}
+.top img{width:52px;height:52px;border-radius:12px}
+.top .name{color:var(--fg);text-decoration:none;font-weight:700;font-size:26px;letter-spacing:-.3px}
+.get{margin-left:auto;background:var(--acc);color:#1E1F29;text-decoration:none;font-weight:700;font-size:16px;padding:11px 20px;border-radius:999px;white-space:nowrap}
+.get:hover{filter:brightness(1.08)}
+h1{font-size:44px;line-height:1.1;letter-spacing:-1px;margin:0 0 40px}
+.ver{margin:0 0 56px}
+.ver h2{display:flex;align-items:center;gap:12px;font-size:32px;letter-spacing:-.5px;margin:0 0 16px}
+.ver h2 .b{font-size:14px;font-weight:600;letter-spacing:0;padding:3px 10px;border-radius:999px;background:rgba(189,147,249,.16);color:var(--acc)}
+.ver h2 .b.ok{background:rgba(80,250,123,.14);color:var(--ok)}
+.shot{display:block;width:100%;border-radius:26px;border:1px solid var(--line);background:var(--card);margin:0 0 18px}
+ul{margin:0 0 14px;padding-left:24px}
+li{margin:6px 0}li::marker{color:var(--acc)}
+.date{color:var(--mut);font-style:italic;font-size:17px;margin:0}
+hr{border:0;border-top:1px solid var(--line);margin:8px 0 36px}
+footer{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;padding:0 0 8px}
+footer h3{color:var(--mut);font-size:16px;font-weight:600;margin:0 0 10px}
+footer a{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-weight:600;margin:0 0 10px}
+footer a:hover{color:var(--acc)}
+footer svg{width:22px;height:22px;flex:none}
+.copy{color:var(--mut);font-size:14px;border-top:1px solid var(--line);margin-top:28px;padding-top:18px}
+@media(max-width:520px){h1{font-size:36px}.ver h2{font-size:28px}.top .name{font-size:22px}.get{font-size:15px;padding:9px 16px}}
+.fam{position:absolute;top:6px;left:0;font-size:13px;color:var(--mut);text-decoration:none}.fam:hover{color:var(--acc)}.top{position:relative;padding-top:26px}
+.lead{color:#C9CCE0;margin:-24px 0 40px}
+.stage{margin:0 0 44px}
+.stage h2{display:flex;align-items:center;gap:12px;font-size:26px;letter-spacing:-.4px;margin:0 0 14px}
+.pill{font-size:13px;font-weight:700;letter-spacing:.02em;padding:4px 11px;border-radius:999px}
+.pill.now{background:rgba(80,250,123,.14);color:#50FA7B}
+.pill.test{background:rgba(255,184,108,.16);color:#FFB86C}
+.pill.next{background:rgba(189,147,249,.18);color:#BD93F9}
+.pill.idea{background:rgba(139,233,253,.14);color:#8BE9FD}
+.items{display:grid;gap:12px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px}
+.item b{display:block;font-size:18px;margin:0 0 4px}
+.item p{margin:0;color:#C9CCE0;font-size:16px}
+.item ul{margin:8px 0 0;padding-left:20px;color:#C9CCE0;font-size:16px}
+.ask{background:linear-gradient(135deg,#3B2F5E,#282A36);border:1px solid #4A3A78;border-radius:22px;padding:22px;text-align:center}
+.ask p{color:#C9CCE0;margin:6px 0 14px}
+.ask a{display:inline-block;background:var(--acc);color:#1E1F29;text-decoration:none;font-weight:700;padding:10px 20px;border-radius:999px}
+</style>
+<link rel="stylesheet" href="../bar.css">
+</head>
+<body>
+<header class="gbar"><a class="logo" href="../"><span class="g">g</span><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="#BD93F9" stroke-width="12"/></svg><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#BD93F9"/><path d="M30 52 L44 66 L72 36" stroke="#282A36" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>apps</a><nav class="tabs"><a href="../">Home</a><a class="on" href="../goodo/">goodo</a></nav></header>
+<main>
+<h1>Roadmap</h1>
+<p class="lead">What I'm working on and what comes next. Plans can change — your feedback decides a lot.</p>
+
+<section class="stage">
+  <h2>In testing <span class="pill test">Beta</span></h2>
+  <div class="items">
+    <div class="item"><b>goodo for Mac</b>
+      <p>A native Mac app with a sidebar, keyboard shortcuts (⌘N, ⌘,) and the same lists, filters and themes. Settings sync with your iPhone through iCloud, and goodo Premium works on both — one purchase.</p></div>
+  </div>
+</section>
+
+<section class="stage">
+  <h2>Coming in 1.1 <span class="pill next">Next update</span></h2>
+  <div class="items">
+    <div class="item"><b>Smaller things you asked for</b>
+      <ul>
+        <li>Create new lists right in goodo — with a name, color and icon.</li>
+        <li>The app icon badge counts tasks that are in progress (started, due later).</li>
+        <li>Voice notes are transcribed in your language.</li>
+        <li>An updated guide, also <a href="guide.html">on the web</a>.</li>
+      </ul></div>
+  </div>
+</section>
+
+<section class="stage">
+  <h2>Next <span class="pill next">Planned</span></h2>
+  <div class="items">
+    <div class="item"><b>goodo for Apple Watch</b>
+      <p>Today's tasks on your wrist, check them off with a tap, add new ones by voice, and complications for your watch face.</p></div>
+  </div>
+</section>
+
+<section class="stage">
+  <h2>Later <span class="pill idea">Ideas</span></h2>
+  <div class="items">
+    <div class="item"><b>Day timeline widget</b>
+      <p>Your day on the Home Screen as a timeline: timed tasks and calendar events as blocks, with a "now" line — one or two days side by side.</p></div>
+    <div class="item"><b>Plan your morning, review your evening</b>
+      <p>A short morning look at what's ahead and an evening summary of what got done — so nothing slips to tomorrow by accident.</p></div>
+  </div>
+</section>
+
+<section class="stage">
+  <h2>Released <span class="pill now">Done</span></h2>
+  <div class="items">
+    <div class="item"><b>goodo 1.0 — 1.0.1</b>
+      <p>First App Store release, now available in the EU as well. See the <a href="version-history.html">version history</a>.</p></div>
+  </div>
+</section>
+
+<div class="ask">
+  <b>Missing something?</b>
+  <p>Ideas and bug reports really shape what gets built next.</p>
+  <a href="mailto:dev.goo.apps@gmail.com?subject=goodo%20idea">Send an idea</a>
+</div>
+
+<hr>
+<footer>
+  <div>
+    <h3>Contact</h3>
+    <a href="mailto:dev.goo.apps@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>dev.goo.apps@gmail.com</a>
+  </div>
+  <div>
+    <h3>goodo</h3>
+    <a href="guide.html">Guide</a>
+      <a href="version-history.html">Version History</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </div>
+</footer>
+<p class="copy">© 2026 gooapps · Michał Gumienny</p>
+</main>
+</body>
+</html>
