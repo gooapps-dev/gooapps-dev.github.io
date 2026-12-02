@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>goodo – przewodnik</title>
+<meta name="description" content="Jak co zrobić w goodo, krok po kroku.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#1E1F29;--card:#282A36;--line:#343746;--fg:#F8F8F2;--mut:#9EA3C0;--acc:#BD93F9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}
+.wrap{max-width:1080px;margin:0 auto;padding:12px 22px 40px;display:grid;grid-template-columns:230px 1fr;gap:40px}
+.head{grid-column:1/-1;display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.head h1{font-size:44px;letter-spacing:-1px;margin:0;line-height:1.1}
+.head p{color:var(--mut);margin:0 0 6px}
+.lang{margin-left:auto;border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;font-weight:600;font-size:14px;color:var(--fg)}
+nav.toc{position:sticky;top:20px;align-self:start;display:flex;flex-direction:column;gap:2px;font-size:15px}
+nav.toc b{color:var(--mut);font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+nav.toc a{color:var(--fg);text-decoration:none;padding:6px 10px;border-radius:10px}
+nav.toc a:hover{background:var(--card);color:var(--acc)}
+article h2{font-size:28px;letter-spacing:-.4px;margin:40px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
+article h2:first-of-type{border-top:0;margin-top:8px}
+article h3{font-size:19px;margin:26px 0 6px;color:var(--acc)}
+article p,article li{color:#E2E4F0}
+article ul,article ol{padding-left:22px}
+article li{margin:4px 0}
+article li::marker{color:var(--acc)}
+article strong{color:var(--fg)}
+article code{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-size:.88em;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+article blockquote{margin:16px 0;padding:12px 16px;border-left:3px solid var(--acc);background:var(--card);border-radius:0 12px 12px 0}
+article blockquote p{margin:0}
+article hr{display:none}
+article table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+article th,article td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+article th{color:var(--mut);font-weight:600}
+footer{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:22px;border-top:1px solid var(--line);padding-top:24px;margin-top:20px}
+footer a{color:var(--fg);text-decoration:none;font-weight:600}
+footer a:hover{color:var(--acc)}
+.copy{grid-column:1/-1;color:var(--mut);font-size:14px;margin:0}
+@media(max-width:820px){.wrap{grid-template-columns:1fr;gap:16px}nav.toc{position:static;flex-direction:row;flex-wrap:wrap}nav.toc b{width:100%}nav.toc a{background:var(--card);font-size:14px}.head h1{font-size:36px}}
+</style>
+<link rel="stylesheet" href="../bar.css">
+</head>
+<body>
+<header class="gbar"><a class="logo" href="../"><span class="g">g</span><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="#BD93F9" stroke-width="12"/></svg><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#BD93F9"/><path d="M30 52 L44 66 L72 36" stroke="#282A36" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>apps</a><nav class="tabs"><a href="../">Home</a><a class="on" href="../goodo/">goodo</a></nav></header>
+<div class="wrap">
+  <div class="head"><h1>Przewodnik</h1><p>Jak co zrobić w goodo, krok po kroku.</p><a class="lang" href="guide.html">English</a></div>
+  <nav class="toc"><b>Spis treści</b>
+<a href="#p-pierwsze-kroki">1. Pierwsze kroki</a>
+<a href="#p-zadania">2. Zadania</a>
+<a href="#p-listy-sekcje-i-filtry">3. Listy, sekcje i filtry</a>
+<a href="#p-planowanie">4. Planowanie</a>
+<a href="#p-szybciej-j-zyk-naturalny-akcje-szablony">5. Szybciej: język naturalny, akcje, szablony</a>
+<a href="#p-powiadomienia-i-alarmy">6. Powiadomienia i alarmy</a>
+<a href="#p-wygl-d">7. Wygląd</a>
+<a href="#p-poza-aplikacj">8. Poza aplikacją</a>
+<a href="#p-pomoc">Pomoc</a>
+  </nav>
+  <article>
+<p>goodo to nakładka na Przypomnienia Apple. Wszystkie zadania i listy zostają w Przypomnieniach z iCloud: te same dane widzisz w aplikacji Przypomnienia, na Macu i w Siri. goodo nie ma kont, serwerów ani śledzenia.</p>
+<p>Przewodnik ma 8 części. Każdy artykuł zaczyna się od jednego zdania „o co chodzi”, potem są kroki.</p>
+<hr />
+<h2 id="p-pierwsze-kroki">1. Pierwsze kroki</h2>
+<h3>Wprowadzenie</h3>
+<p>Przy pierwszym uruchomieniu goodo pokazuje krótkie wprowadzenie i prosi o dwa dostępy:</p>
+<ul>
+<li><strong>Przypomnienia</strong> — bez tego goodo nie działa.</li>
+<li><strong>Kalendarz</strong> — opcjonalnie, żeby widzieć wydarzenia obok zadań.</li>
+</ul>
+<p>Wprowadzenie możesz obejrzeć ponownie: <strong>Ustawienia › Wprowadzenie</strong>.</p>
+<h3>Ekran główny</h3>
+<ul>
+<li><strong>Dolny pasek</strong> — do 4 ekranów (np. Inbox, Dziś, Plan, Kiedyś) i <strong>Przeglądaj</strong> na końcu. Kolejność zmienisz w <strong>Ustawienia › Dolny pasek</strong>.</li>
+<li><strong>Nagłówek</strong> — tytuł ekranu, linia statusu (data, liczba zadań, czas), a po prawej lupa i menu.</li>
+<li><strong>★ i +</strong> nad paskiem — ★ otwiera ulubione (listy, filtry, szablony), + dodaje zadanie.</li>
+</ul>
+<h3>Dodawanie zadania</h3>
+<ol>
+<li>
+<p>Dotknij <strong>+</strong>.</p>
+</li>
+<li>
+<p>Wpisz zadanie zwykłym tekstem, np. <code>Zadzwonić do mamy jutro 18:30 p1 #rodzina @Dom</code>.</p>
+</li>
+<li>
+<p>goodo koloruje to, co rozpoznało (datę, priorytet, tag, listę), a pod polem pokazuje podgląd.</p>
+</li>
+<li>
+<p>Wyślij strzałką. <strong>Dodaj kolejne</strong> zostawia okno otwarte na następne zadanie.</p>
+</li>
+</ol>
+<p>Pod polem masz też notatkę, link, wybór listy i tagu oraz przyciski szybkich akcji (np. „Jutro rano”, „Weekend”).</p>
+<h3>Inbox</h3>
+<p>Zadania dodane bez wskazanej listy trafiają do <strong>Inboxu</strong>. Listę Inbox wybierasz w <strong>Ustawienia › Lista Inbox</strong>. Inbox to dobre miejsce na szybkie wrzucanie myśli i późniejsze porządkowanie.</p>
+<hr />
+<h2 id="p-zadania">2. Zadania</h2>
+<h3>Okno zadania</h3>
+<p>Dotknij zadania, żeby je otworzyć. Na górze masz kółko (ukończ), tytuł i kosz. Niżej są sekcje:</p>
+<ul>
+<li><strong>Notatka</strong> — z formatowaniem Markdown. Dotknij, żeby edytować. Ikona skanera wczytuje tekst z aparatu.</li>
+<li><strong>Akcje</strong> — Twoje szybkie akcje, jednym dotknięciem.</li>
+<li><strong>Daty</strong> — termin, godzina, start, deadline, powtarzanie, czas trwania i alarm na pełnym ekranie, każde w jednej linii.</li>
+<li><strong>Priorytet, lista i sekcja.</strong></li>
+<li><strong>Tagi, checklista, linki, załączniki.</strong></li>
+</ul>
+<p>Kolejność sekcji i to, które są widoczne, ustawisz w <strong>Ustawienia › Okno zadania</strong>.</p>
+<h3>Termin, start i deadline</h3>
+<ul>
+<li><strong>Termin</strong> — kiedy chcesz zadanie zrobić.</li>
+<li><strong>Start</strong> — od kiedy zadanie ma być widoczne. Zadanie z późniejszym startem jest ukryte do tej chwili (ikona zegara w nagłówku pokazuje ukryte).</li>
+<li><strong>Deadline</strong> — nieprzekraczalna data. Na liście widać, ile dni zostało (ikona tarczy). Działa też przy zadaniach cyklicznych: deadline przesuwa się razem z terminem.</li>
+</ul>
+<h3>Powtarzanie</h3>
+<p>Ustawisz je w oknie zadania, przyciskiem daty pod polem dodawania albo tekstem: <code>co tydzień</code>, <code>codziennie</code>, <code>co miesiąc</code>, <code>co poniedziałek</code>, <code>każdy 1</code> (1. dnia każdego miesiąca), <code>każdego 15 dnia miesiąca</code>. Opcja <strong>po wykonaniu</strong> liczy następny termin od dnia odhaczenia, a nie od poprzedniego terminu.</p>
+<h3>Priorytety</h3>
+<p>Cztery poziomy: <strong>p1</strong> (wysoki), <strong>p2</strong>, <strong>p3</strong>, <strong>p4</strong> (brak). Kolor kółka przy zadaniu pokazuje priorytet.</p>
+<h3>Tagi</h3>
+<p>Tagi zapisują się w notatce jako <code>#tag</code>, więc działają też w innych aplikacjach. Dodasz je tekstem (<code>#zakupy</code>), w oknie zadania albo z menu po przytrzymaniu zadania. Kolor tagu zmienisz w <strong>Przeglądaj › Filtry i tagi</strong>.</p>
+<h3>Checklista</h3>
+<p>Lista kroków wewnątrz zadania. Na liście zadań widać postęp, np. <code>2/3</code>.</p>
+<h3>Linki, mapy i załączniki</h3>
+<ul>
+<li>Możesz dodać <strong>kilka linków</strong>. Link z Apple Maps lub Google Maps pokazuje się jako karta z mapką.</li>
+<li><strong>Załączniki</strong> (zdjęcia, pliki) są zapisane na iCloud Drive, więc widzisz je też na innych urządzeniach. Pierwsze zdjęcie może być widoczne na liście na całą szerokość. Włączysz to w <strong>Ustawienia › Wiersz zadania › Elementy pod zadaniem</strong>.</li>
+</ul>
+<h3>Ukończone zadania</h3>
+<p>Dotknij kółka, żeby odhaczyć zadanie. Przez chwilę zobaczysz „Cofnij”. Ukończone pokażesz w menu <strong>Wyświetlanie › Pokaż ukończone</strong>.</p>
+<hr />
+<h2 id="p-listy-sekcje-i-filtry">3. Listy, sekcje i filtry</h2>
+<h3>Listy</h3>
+<p>Listy goodo to Twoje listy Przypomnień. Wszystkie znajdziesz w <strong>Przeglądaj</strong>. Kolor i ikonę listy możesz zmienić. Nową listę dodasz przyciskiem <strong>+</strong> przy Listach w <strong>Przeglądaj</strong> (na iPadzie i Macu: przy Listach w pasku bocznym), od razu z nazwą, kolorem i ikoną.</p>
+<h3>Menu Wyświetlanie</h3>
+<p>Na każdej liście i filtrze jest przycisk z ikoną lejka w nagłówku. Otwiera menu <strong>Wyświetlanie</strong>, w którym ustawisz:</p>
+<ul>
+<li><strong>Układ</strong> — Lista, Tablica albo Kalendarz.</li>
+<li><strong>Grupowanie</strong> — według sekcji, terminu, priorytetu, listy, tagu albo deadline’u. Możesz też grupować tak jak sortowanie albo wcale.</li>
+<li><strong>Sortowanie</strong> — ręcznie, po terminie, priorytecie, deadlinie, alfabetycznie albo po dacie utworzenia, rosnąco lub malejąco.</li>
+<li><strong>Filtry</strong> — zakres dat, deadline, priorytety (p1–p4) i tag.</li>
+<li><strong>Pokaż ukończone.</strong></li>
+<li><strong>Resetuj wszystko.</strong></li>
+</ul>
+<p>Ustawienia zapamiętują się osobno dla każdej listy. Gdy coś jest włączone, ikona lejka jest wypełniona, a linia statusu pokazuje aktywny filtr.</p>
+<h3>Sekcje</h3>
+<p>Sekcje dzielą listę na części, np. „Do kupienia”, „Na później”.</p>
+<ol>
+<li>
+<p>Otwórz listę › ikona lejka › <strong>Sekcje</strong> › wpisz nazwę › <strong>Dodaj</strong>. Albo dotknij <strong>Dodaj sekcję</strong> pod listą.</p>
+</li>
+<li>
+<p>Zadanie przeniesiesz do sekcji na trzy sposoby: przytrzymaj je › <strong>Przenieś do sekcji</strong>, wybierz sekcję w oknie zadania albo przeciągnij kartę na tablicy.</p>
+</li>
+<li>
+<p>Przytrzymaj nagłówek sekcji, żeby dodać w niej zadanie, zmienić nazwę albo ją usunąć.</p>
+</li>
+</ol>
+<blockquote>
+<p><strong>Ważne:</strong> sekcje działają tylko w goodo. Aplikacja Przypomnienia ich nie pokaże. Sekcja zapisuje się przy zadaniu, więc goodo na innych urządzeniach z tym samym iCloud ją zobaczy. Po usunięciu sekcji zadania zostają na liście, bez sekcji.</p>
+</blockquote>
+<h3>Tablica</h3>
+<p>Układ <strong>Tablica</strong> pokazuje grupy jako kolumny. Przeciągnij kartę do innej kolumny, żeby zmienić sekcję, priorytet, listę albo dzień. Osobny ekran <strong>Tablica</strong> (w Przeglądaj) pokazuje wszystkie zadania po listach, priorytecie albo dniach.</p>
+<h3>Kalendarz</h3>
+<p>Układ <strong>Kalendarz</strong> pokazuje miesiąc z kropkami w dniach, w których są zadania. Dotknij dnia, żeby zobaczyć jego zadania. Przesuń palcem, żeby zmienić miesiąc. <strong>Dziś</strong> wraca do bieżącego miesiąca.</p>
+<h3>Własne filtry</h3>
+<p>Filtr to zapisany widok według warunków, np. „p1 z deadline’em w pracy”. Tworzysz go w <strong>Przeglądaj › Filtry i tagi › +</strong>. Do wyboru:</p>
+<ul>
+<li>listy, tagi, priorytety i zakres dat;</li>
+<li>rodzaj zadania: cykliczne, z alarmem, z lokalizacją, z tagiem, checklistą, linkiem, notatką, deadlinem albo datą;</li>
+<li>„zmienione w ostatnich N dniach”;</li>
+<li>zadania otwarte, ukończone albo wszystkie;</li>
+<li>własna ikona, kolor i sortowanie.</li>
+</ul>
+<h3>Fokus (zakres dat)</h3>
+<p>W menu Wyświetlanie, w części Filtry › <strong>Data</strong>, zawęzisz listę do np. „najbliższe 7 dni”. Możesz przy tym dołączyć zaległe zadania i zadania bez daty.</p>
+<hr />
+<h2 id="p-planowanie">4. Planowanie</h2>
+<h3>Dziś</h3>
+<p>Ekran <strong>Dziś</strong> pokazuje zaległe zadania, dzisiejsze zadania i wydarzenia z kalendarza.</p>
+<ul>
+<li><strong>Oś dnia</strong> — pasek godzin z blokami zadań i wydarzeń. Dotknij bloku, żeby zobaczyć szczegóły. Strzałkami przejdziesz do innego dnia.</li>
+<li><strong>Pigułka w linii statusu:</strong></li>
+<li>na innym dniu: <strong>Dziś</strong>, czyli powrót do dzisiaj;</li>
+<li>gdy są zaległe zadania: <strong>Zaległe na dziś (N)</strong>, czyli przeniesienie ich jednym dotknięciem.</li>
+<li>Ikona zegara pokazuje zadania ukryte do godziny startu.</li>
+</ul>
+<h3>Plan</h3>
+<p><strong>Plan</strong> ma dwa widoki:</p>
+<ul>
+<li><strong>Lista</strong> — zadania pogrupowane po dniach.</li>
+<li><strong>Tydzień</strong> — pasek dni z liczbą zadań. Przesuń palcem, żeby zmienić tydzień. Pigułka <strong>Dziś</strong> wraca do bieżącego tygodnia.</li>
+</ul>
+<h3>Kiedyś</h3>
+<p>Zadania bez daty — miejsce na pomysły i rzeczy „kiedyś”.</p>
+<h3>Wydarzenia z kalendarza</h3>
+<p>goodo pokazuje wydarzenia obok zadań. Dotknij wydarzenia, żeby zobaczyć i zmienić czas, miejsce (z mapką), alerty, powtarzanie, kalendarz i notatkę. Które kalendarze są widoczne, ustawisz w <strong>Ustawienia › Kalendarz i oś dnia</strong>.</p>
+<hr />
+<h2 id="p-szybciej-j-zyk-naturalny-akcje-szablony">5. Szybciej: język naturalny, akcje, szablony</h2>
+<h3>Język naturalny</h3>
+<p>W polu dodawania goodo rozumie:</p>
+<table>
+<thead>
+<tr>
+<th>Wpisz</th>
+<th>Znaczy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>dziś</code>, <code>jutro</code>, <code>pojutrze</code>, <code>pt</code>, <code>12.11</code>, <code>27/1</code>, <code>2026-01-27</code>, <code>27 sty</code></td>
+<td>termin</td>
+</tr>
+<tr>
+<td><code>w przyszły piątek</code>, <code>przyszły tydzień</code>, <code>następny miesiąc</code>, <code>w ten weekend</code></td>
+<td>termin</td>
+</tr>
+<tr>
+<td><code>koniec miesiąca</code>, <code>połowa stycznia</code>, <code>trzeci piątek stycznia</code></td>
+<td>termin</td>
+</tr>
+<tr>
+<td><code>wigilia</code>, <code>sylwester</code>, <code>walentynki</code>, <code>6 tygodni przed sylwestrem</code></td>
+<td>termin</td>
+</tr>
+<tr>
+<td><code>8:15</code>, <code>o 18</code>, <code>6pm</code>, <code>w południe</code></td>
+<td>godzina</td>
+</tr>
+<tr>
+<td><code>rano</code>, <code>po południu</code>, <code>wieczorem</code>, <code>jutro rano</code></td>
+<td>pora dnia (9, 14, 19)</td>
+</tr>
+<tr>
+<td><code>za 3 dni</code>, <code>za 20 min</code>, <code>+5 dni</code></td>
+<td>termin względny</td>
+</tr>
+<tr>
+<td><code>kiedyś</code>, <code>bez daty</code></td>
+<td>bez terminu</td>
+</tr>
+<tr>
+<td><code>od pn</code>, <code>od 15:00</code></td>
+<td>data startu</td>
+</tr>
+<tr>
+<td><code>codziennie</code>, <code>co tydzień</code>, <code>co miesiąc</code>, <code>co kwartał</code>, <code>co rok</code></td>
+<td>powtarzanie</td>
+</tr>
+<tr>
+<td><code>co 3 dni</code>, <code>co drugi tydzień</code>, <code>co 2 miesiące</code></td>
+<td>powtarzanie z odstępem</td>
+</tr>
+<tr>
+<td><code>co pon, śr i pt</code>, <code>co weekend</code>, <code>w dni robocze</code></td>
+<td>powtarzanie w dni tygodnia</td>
+</tr>
+<tr>
+<td><code>każdy 1</code>, <code>co 2, 15, 27</code>, <code>co ostatni dzień</code></td>
+<td>powtarzanie w dni miesiąca</td>
+</tr>
+<tr>
+<td><code>co pierwszy poniedziałek</code>, <code>co ostatni dzień roboczy</code></td>
+<td>powtarzanie: n-ty dzień</td>
+</tr>
+<tr>
+<td><code>co pt o 20:00 od 1 gru do 31 sty</code>, <code>codziennie przez 3 tygodnie</code></td>
+<td>z godziną, startem i końcem</td>
+</tr>
+<tr>
+<td><code>co! 2 tygodnie</code>, <code>po 10 dniach</code></td>
+<td>powtarzanie od dnia wykonania</td>
+</tr>
+<tr>
+<td><code>p1</code>…<code>p4</code></td>
+<td>priorytet</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>alarm na pełnym ekranie</td>
+</tr>
+<tr>
+<td><code>~30m</code>, <code>~1h</code></td>
+<td>czas trwania</td>
+</tr>
+<tr>
+<td><code>#tag</code></td>
+<td>tag</td>
+</tr>
+<tr>
+<td><code>@Lista</code></td>
+<td>lista</td>
+</tr>
+</tbody>
+</table>
+<p>Działa też po angielsku (<code>tomorrow</code>, <code>every week</code>, <code>in 2 hours</code>). Własne słowa dodasz w <strong>Ustawienia › Język naturalny</strong>, np. „rano” = 8:00. Dotknięcie zaznaczonego fragmentu wyłącza jego rozpoznanie.</p>
+<h3>Szybkie akcje</h3>
+<p>Akcja to zestaw zmian wykonywanych jednym dotknięciem, np. „Jutro rano” = jutro 9:00, albo „Weekend”. Akcje są w oknie zadania, przy dodawaniu, w menu po przytrzymaniu i w przesunięciach. Własne tworzysz w <strong>Ustawienia › Szybkie akcje</strong>.</p>
+<h3>Zaznaczanie wielu zadań</h3>
+<p>Menu w prawym górnym rogu › <strong>Zaznacz zadania</strong>. Potem dolny pasek pozwala wykonać akcję na wszystkich naraz.</p>
+<h3>Przesunięcia</h3>
+<p>Przesuń zadanie w lewo lub w prawo, żeby je odhaczyć, usunąć albo wykonać akcję. Co jest pod przesunięciem, ustawisz w <strong>Ustawienia › Przesunięcia</strong>. Tryb „progresywny” działa tak: im dalej przesuniesz, tym dalsza czynność.</p>
+<h3>Szablony</h3>
+<p>Szablon to gotowe zadanie albo zestaw zadań do wstawienia jednym ruchem, np. „Pakowanie na wyjazd”. Zarządzasz nimi w <strong>Ustawienia › Szablony</strong>, a wstawiasz z ★.</p>
+<h3>Ulubione</h3>
+<p>★ nad dolnym paskiem otwiera Twoje ulubione listy, filtry i szablony.</p>
+<hr />
+<h2 id="p-powiadomienia-i-alarmy">6. Powiadomienia i alarmy</h2>
+<h3>Przypomnienia</h3>
+<p>Zadanie z godziną wysyła powiadomienie. Z powiadomienia możesz odhaczyć zadanie albo je odłożyć („Później”).</p>
+<h3>Ponawianie</h3>
+<p>goodo może ponawiać powiadomienie, dopóki nie odhaczysz zadania: <strong>Ustawienia › Powiadomienia goodo › Ponawianie</strong>.</p>
+<h3>Alarm na pełnym ekranie</h3>
+<p>Włącz <strong>Alarm</strong> w oknie zadania albo dopisz <code>!</code> przy dodawaniu. W wybranej godzinie zadzwoni alarm jak budzik. Ma przyciski <strong>Zrobione</strong> (odhacza zadanie) i <strong>Drzemka</strong>. Test: <strong>Ustawienia › Alarmy › Test: alarm za 10 s</strong>.</p>
+<h3>Ekran blokady i Dynamic Island</h3>
+<p><strong>Live Activity</strong> pokazuje dzisiejsze zadania na ekranie blokady i w Dynamic Island. Możesz je stamtąd odhaczać bez odblokowywania telefonu. Ustawienia: <strong>Ustawienia › Ekran blokady</strong>.</p>
+<h3>Plakietka</h3>
+<p>Liczba na ikonie goodo, np. zadania na dziś albo tylko zaległe: <strong>Ustawienia › Plakietka na ikonie</strong>.</p>
+<hr />
+<h2 id="p-wygl-d">7. Wygląd</h2>
+<h3>Motywy</h3>
+<p>Kilka gotowych motywów (np. Dracula, Fosfor, Grafit) z podglądem na żywo. Własny motyw: <strong>Ustawienia › Kolory motywu › Zapisz jako nowy motyw</strong>.</p>
+<h3>Ikona aplikacji</h3>
+<p>Dodatkowe ikony w <strong>Ustawienia › Ikona aplikacji</strong>. Część odblokujesz za poziomy.</p>
+<h3>Wiersz zadania</h3>
+<p>Ustawisz, co widać pod tytułem i w jakiej kolejności: listę, termin, tagi, podgląd notatki i linków, zdjęcia. Do tego liczbę linii tytułu, linię między zadaniami i wielkość tekstu: <strong>Ustawienia › Wiersz zadania</strong>.</p>
+<h3>Język</h3>
+<p>Polski lub angielski: <strong>Ustawienia iOS › goodo › Język</strong>.</p>
+<hr />
+<h2 id="p-poza-aplikacj">8. Poza aplikacją</h2>
+<h3>Widżety</h3>
+<p>Przytrzymaj ekran główny › <strong>+</strong> › goodo. Do wyboru:</p>
+<ul>
+<li><strong>Lista zadań</strong> — dowolna lista lub filtr, opcjonalnie z drugą linią szczegółów;</li>
+<li><strong>Dwie kolumny</strong> i <strong>Lista z kalendarzem</strong>;</li>
+<li><strong>Tydzień</strong> i <strong>Kalendarz miesiąca</strong>;</li>
+<li><strong>Skróty goodo</strong> — szybkie dodawanie, wyszukiwanie, Dziś;</li>
+<li><strong>Postęp</strong> — poziom, wykres tygodnia i mapa aktywności.</li>
+</ul>
+<p>Przycisk <strong>+</strong> w widżecie otwiera dodawanie w goodo albo Twój własny Skrót. Duże widżety mają też wersję na cały ekran (iOS 27).</p>
+<h3>Skróty, Siri i Przycisk czynności</h3>
+<p>W aplikacji Skróty znajdziesz akcje goodo: Dodaj zadanie, Dodaj kilka zadań, Zadania na dziś, Szukaj zadań, Pokaż listę, Otwórz Dziś, Otwórz listę i inne. Przycisk czynności: <strong>Ustawienia iOS › Przycisk czynności › Skrót › goodo › Dodaj zadanie</strong>. Po przytrzymaniu przycisku dyktujesz zadanie bez otwierania aplikacji.</p>
+<h3>Udostępnianie do goodo</h3>
+<p>W Safari, Mailu czy Notatkach: <strong>Udostępnij › goodo</strong>. Tytuł strony staje się zadaniem, a link trafia do zadania.</p>
+<h3>Import z Todoist</h3>
+<p><strong>Ustawienia › Import z Todoist</strong>. W Todoist w przeglądarce pobierz kopię zapasową (<strong>Ustawienia › Kopie zapasowe</strong>, plik ZIP) albo wyeksportuj projekt jako CSV, zapisz plik w aplikacji Pliki i wybierz go w goodo.</p>
+<ul>
+<li>Każdy projekt to lista: Inbox trafia do Inboxu goodo, projekt o tej samej nazwie co Twoja lista dołącza do niej, pozostałe tworzą nowe listy.</li>
+<li>Przenoszone są sekcje, podzadania (jako checklista), etykiety (jako tagi), priorytety, terminy z powtarzaniem, deadline'y, czas trwania, opisy i komentarze.</li>
+<li>Termin, którego goodo nie zrozumie, zostaje zapisany w notatce zadania.</li>
+<li><strong>Pomiń duplikaty</strong> nie doda drugi raz zadania, które już jest na liście.</li>
+</ul>
+<h3>Linki goodo (URL scheme)</h3>
+<ul>
+<li><code>goodo://add</code> — dodawanie</li>
+<li><code>goodo://search</code> — wyszukiwanie</li>
+<li><code>goodo://open?ref=tab:today</code> — ekran Dziś</li>
+<li><code>goodo://task?id=…</code> — konkretne zadanie</li>
+</ul>
+<h3>Postęp i raporty</h3>
+<ul>
+<li><strong>Postęp</strong> — punkty za ukończone zadania, poziomy, cel dzienny i serie. Wyłączysz go jednym przełącznikiem.</li>
+<li><strong>Raporty</strong> — podsumowanie tygodnia, miesiąca lub roku z eksportem do PDF i Markdown.</li>
+</ul>
+<h3>Prywatność i synchronizacja</h3>
+<p>Zadania są w Przypomnieniach z iCloud i synchronizują się przez Apple. Ustawienia goodo (motywy, filtry, sekcje list) są na urządzeniu. Wyjątek: przypisanie zadania do sekcji jest zapisane w samym zadaniu.</p>
+<hr />
+<h2 id="p-pomoc">Pomoc</h2>
+<ul>
+<li><strong>Co nowego</strong> — lista zmian: <strong>Ustawienia › Co nowego</strong>.</li>
+<li><strong>Sugestia lub błąd</strong> — <strong>Ustawienia › Zgłoś sugestię lub błąd</strong> otwiera e-mail z wersją aplikacji i systemu.</li>
+</ul>
+  </article>
+  <footer>
+    <a href="mailto:dev.goo.apps@gmail.com">dev.goo.apps@gmail.com</a>
+    <a href="version-history.html">Historia wersji</a>
+    <a href="support.html">Wsparcie</a>
+    <a href="privacy.html">Polityka prywatności</a>
+  </footer>
+  <p class="copy">© 2026 gooapps · Michał Gumienny</p>
+</div>
+</body>
+</html>

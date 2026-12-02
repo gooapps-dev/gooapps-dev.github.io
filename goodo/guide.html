@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>goodo Guide</title>
+<meta name="description" content="How to do things in goodo, step by step.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#1E1F29;--card:#282A36;--line:#343746;--fg:#F8F8F2;--mut:#9EA3C0;--acc:#BD93F9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 Inter,-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}
+.wrap{max-width:1080px;margin:0 auto;padding:12px 22px 40px;display:grid;grid-template-columns:230px 1fr;gap:40px}
+.head{grid-column:1/-1;display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.head h1{font-size:44px;letter-spacing:-1px;margin:0;line-height:1.1}
+.head p{color:var(--mut);margin:0 0 6px}
+.lang{margin-left:auto;border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;font-weight:600;font-size:14px;color:var(--fg)}
+nav.toc{position:sticky;top:20px;align-self:start;display:flex;flex-direction:column;gap:2px;font-size:15px}
+nav.toc b{color:var(--mut);font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+nav.toc a{color:var(--fg);text-decoration:none;padding:6px 10px;border-radius:10px}
+nav.toc a:hover{background:var(--card);color:var(--acc)}
+article h2{font-size:28px;letter-spacing:-.4px;margin:40px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
+article h2:first-of-type{border-top:0;margin-top:8px}
+article h3{font-size:19px;margin:26px 0 6px;color:var(--acc)}
+article p,article li{color:#E2E4F0}
+article ul,article ol{padding-left:22px}
+article li{margin:4px 0}
+article li::marker{color:var(--acc)}
+article strong{color:var(--fg)}
+article code{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-size:.88em;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+article blockquote{margin:16px 0;padding:12px 16px;border-left:3px solid var(--acc);background:var(--card);border-radius:0 12px 12px 0}
+article blockquote p{margin:0}
+article hr{display:none}
+article table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+article th,article td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+article th{color:var(--mut);font-weight:600}
+footer{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:22px;border-top:1px solid var(--line);padding-top:24px;margin-top:20px}
+footer a{color:var(--fg);text-decoration:none;font-weight:600}
+footer a:hover{color:var(--acc)}
+.copy{grid-column:1/-1;color:var(--mut);font-size:14px;margin:0}
+@media(max-width:820px){.wrap{grid-template-columns:1fr;gap:16px}nav.toc{position:static;flex-direction:row;flex-wrap:wrap}nav.toc b{width:100%}nav.toc a{background:var(--card);font-size:14px}.head h1{font-size:36px}}
+</style>
+<link rel="stylesheet" href="../bar.css">
+</head>
+<body>
+<header class="gbar"><a class="logo" href="../"><span class="g">g</span><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="#BD93F9" stroke-width="12"/></svg><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#BD93F9"/><path d="M30 52 L44 66 L72 36" stroke="#282A36" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>apps</a><nav class="tabs"><a href="../">Home</a><a class="on" href="../goodo/">goodo</a></nav></header>
+<div class="wrap">
+  <div class="head"><h1>Guide</h1><p>How to do things in goodo, step by step.</p><a class="lang" href="guide-pl.html">Polski</a></div>
+  <nav class="toc"><b>Contents</b>
+<a href="#p-getting-started">1. Getting started</a>
+<a href="#p-tasks">2. Tasks</a>
+<a href="#p-lists-sections-and-filters">3. Lists, sections and filters</a>
+<a href="#p-planning">4. Planning</a>
+<a href="#p-faster-natural-language-actions-templates">5. Faster: natural language, actions, templates</a>
+<a href="#p-notifications-and-alarms">6. Notifications and alarms</a>
+<a href="#p-appearance">7. Appearance</a>
+<a href="#p-outside-the-app">8. Outside the app</a>
+<a href="#p-help">Help</a>
+  </nav>
+  <article>
+<p>goodo is a layer on top of Apple Reminders. All your tasks and lists stay in iCloud Reminders, so you see the same data in the Reminders app, on your Mac and in Siri. goodo has no accounts, no servers and no tracking.</p>
+<p>The guide has 8 parts. Each article opens with one sentence on what it's about, then the steps.</p>
+<hr />
+<h2 id="p-getting-started">1. Getting started</h2>
+<h3>Introduction</h3>
+<p>On first launch goodo shows a short introduction and asks for two permissions:</p>
+<ul>
+<li><strong>Reminders</strong> — goodo doesn't work without it.</li>
+<li><strong>Calendar</strong> — optional, to see events next to your tasks.</li>
+</ul>
+<p>You can watch the introduction again: <strong>Settings › Intro</strong>.</p>
+<h3>Main screen</h3>
+<ul>
+<li><strong>Tab bar</strong> — up to 4 screens (e.g. Inbox, Today, Upcoming, Someday) plus <strong>Browse</strong> at the end. Change the order in <strong>Settings › Tab bar</strong>.</li>
+<li><strong>Header</strong> — the screen title, a status line (date, number of tasks, time), and the magnifier and menu on the right.</li>
+<li><strong>★ and +</strong> above the bar — ★ opens favorites (lists, filters, templates), + adds a task.</li>
+</ul>
+<h3>Adding a task</h3>
+<ol>
+<li>
+<p>Tap <strong>+</strong>.</p>
+</li>
+<li>
+<p>Type the task in plain words, e.g. <code>Call mom tomorrow 6:30pm p1 #family @Home</code>.</p>
+</li>
+<li>
+<p>goodo highlights what it recognized (date, priority, tag, list) and shows a preview below the field.</p>
+</li>
+<li>
+<p>Send it with the arrow. <strong>Add more</strong> keeps the window open for the next task.</p>
+</li>
+</ol>
+<p>Below the field you also have a note, a link, list and tag pickers, and quick action buttons (e.g. "Tomorrow morning", "Weekend").</p>
+<h3>Inbox</h3>
+<p>Tasks added without a list go to the <strong>Inbox</strong>. Pick your Inbox list in <strong>Settings › Inbox list</strong>. The Inbox is a good place to drop quick thoughts and sort them out later.</p>
+<hr />
+<h2 id="p-tasks">2. Tasks</h2>
+<h3>Task window</h3>
+<p>Tap a task to open it. At the top are a circle (complete), the title and a trash can. Below are the sections:</p>
+<ul>
+<li><strong>Note</strong> — with Markdown formatting. Tap to edit. The scanner icon reads text from the camera.</li>
+<li><strong>Actions</strong> — your quick actions, one tap each.</li>
+<li><strong>Dates</strong> — due date, time, start, deadline, repeat, duration and the full-screen alarm, each on one line.</li>
+<li><strong>Priority, list and section.</strong></li>
+<li><strong>Tags, checklist, links, attachments.</strong></li>
+</ul>
+<p>Set the order of the sections and which ones are visible in <strong>Settings › Task window</strong>.</p>
+<h3>Due date, start and deadline</h3>
+<ul>
+<li><strong>Due date</strong> — when you want to do the task.</li>
+<li><strong>Start</strong> — when the task should become visible. A task with a later start is hidden until then (the clock icon in the header shows hidden tasks).</li>
+<li><strong>Deadline</strong> — the date you can't miss. The list shows how many days are left (target icon). It also works for repeating tasks: the deadline moves along with the due date.</li>
+</ul>
+<h3>Repeat</h3>
+<p>Set it in the task window, with the date button below the add field, or by typing: <code>every week</code>, <code>daily</code>, <code>monthly</code>, <code>every monday</code>, <code>every 1st</code> (the 1st of each month), <code>every 15th of the month</code>. The <strong>after completion</strong> option counts the next date from the day you check the task off, not from the previous due date.</p>
+<h3>Priorities</h3>
+<p>Four levels: <strong>p1</strong> (high), <strong>p2</strong>, <strong>p3</strong>, <strong>p4</strong> (none). The color of the task's circle shows its priority.</p>
+<h3>Tags</h3>
+<p>Tags are saved in the note as <code>#tag</code>, so they also work in other apps. Add them by typing (<code>#groceries</code>), in the task window, or from the menu when you press and hold a task. Change a tag's color in <strong>Browse › Filters &amp; Tags</strong>.</p>
+<h3>Checklist</h3>
+<p>A list of steps inside a task. The task list shows the progress, e.g. <code>2/3</code>.</p>
+<h3>Links, maps and attachments</h3>
+<ul>
+<li>You can add <strong>several links</strong>. An Apple Maps or Google Maps link shows as a card with a small map.</li>
+<li><strong>Attachments</strong> (photos, files) are stored in iCloud Drive, so your other devices see them too. The first photo can show full width in the list. Turn this on in <strong>Settings › Task row › Items under a task</strong>.</li>
+</ul>
+<h3>Completed tasks</h3>
+<p>Tap the circle to check a task off. You'll see "Undo" for a moment. Show completed tasks with <strong>Display › Show completed</strong>.</p>
+<hr />
+<h2 id="p-lists-sections-and-filters">3. Lists, sections and filters</h2>
+<h3>Lists</h3>
+<p>goodo's lists are your Reminders lists. You'll find all of them in <strong>Browse</strong>. You can change a list's color and icon. To create a new list, tap <strong>+</strong> next to Lists in <strong>Browse</strong> (on iPad and Mac: next to Lists in the sidebar) and pick a name, color and icon.</p>
+<h3>Display menu</h3>
+<p>Every list and filter has a funnel button in the header. It opens the <strong>Display</strong> menu, where you set:</p>
+<ul>
+<li><strong>Layout</strong> — List, Board or Calendar.</li>
+<li><strong>Grouping</strong> — by section, due date, priority, list, tag or deadline. You can also group the same as the sorting, or not at all.</li>
+<li><strong>Sorting</strong> — manual, by due date, priority, deadline, alphabetical or by creation date, ascending or descending.</li>
+<li><strong>Filters</strong> — date range, deadline, priorities (p1–p4) and tag.</li>
+<li><strong>Show completed.</strong></li>
+<li><strong>Reset all.</strong></li>
+</ul>
+<p>The settings are remembered separately for each list. When something is on, the funnel icon is filled and the status line shows the active filter.</p>
+<h3>Sections</h3>
+<p>Sections split a list into parts, e.g. "To buy", "Later".</p>
+<ol>
+<li>
+<p>Open the list › funnel icon › <strong>Sections</strong> › type a name › <strong>Add</strong>. Or tap <strong>Add section</strong> below the list.</p>
+</li>
+<li>
+<p>You can move a task to a section in three ways: press and hold it › <strong>Move to section</strong>, pick the section in the task window, or drag the card on the board.</p>
+</li>
+<li>
+<p>Press and hold a section header to add a task to it, rename it or delete it.</p>
+</li>
+</ol>
+<blockquote>
+<p><strong>Important:</strong> sections work only in goodo. The Reminders app won't show them. The section is saved with the task, so goodo on your other devices with the same iCloud sees it. When you delete a section, its tasks stay on the list without a section.</p>
+</blockquote>
+<h3>Board</h3>
+<p>The <strong>Board</strong> layout shows groups as columns. Drag a card to another column to change its section, priority, list or day. The separate <strong>Board</strong> screen (in Browse) shows all tasks by list, priority or day.</p>
+<h3>Calendar</h3>
+<p>The <strong>Calendar</strong> layout shows the month with dots on days that have tasks. Tap a day to see its tasks. Swipe to change the month. <strong>Today</strong> goes back to the current month.</p>
+<h3>Custom filters</h3>
+<p>A filter is a saved view based on conditions, e.g. "p1 with a deadline at work". Create one in <strong>Browse › Filters &amp; Tags › +</strong>. You can choose:</p>
+<ul>
+<li>lists, tags, priorities and a date range;</li>
+<li>task type: repeating, with alarm, location, tag, checklist, link, note, deadline or date;</li>
+<li>"changed in the last N days";</li>
+<li>open, completed or all tasks;</li>
+<li>a custom icon, color and sorting.</li>
+</ul>
+<h3>Focus (date range)</h3>
+<p>In the Display menu, under Filters › <strong>Date</strong>, narrow the list to e.g. "next 7 days". You can also include overdue tasks and tasks without a date.</p>
+<hr />
+<h2 id="p-planning">4. Planning</h2>
+<h3>Today</h3>
+<p>The <strong>Today</strong> screen shows overdue tasks, today's tasks and calendar events.</p>
+<ul>
+<li><strong>Day timeline</strong> — a bar of hours with blocks for tasks and events. Tap a block to see details. Use the arrows to go to another day.</li>
+<li><strong>Pill in the status line:</strong></li>
+<li>on another day: <strong>Today</strong>, which takes you back to today;</li>
+<li>when you have overdue tasks: <strong>Overdue to today (N)</strong>, which moves them all with one tap.</li>
+<li>The clock icon shows tasks hidden until their start time.</li>
+</ul>
+<h3>Upcoming</h3>
+<p><strong>Upcoming</strong> has two views:</p>
+<ul>
+<li><strong>List</strong> — tasks grouped by day.</li>
+<li><strong>Week</strong> — a strip of days with task counts. Swipe to change the week. The <strong>Today</strong> pill takes you back to the current week.</li>
+</ul>
+<h3>Someday</h3>
+<p>Tasks without a date — a place for ideas and "someday" things.</p>
+<h3>Calendar events</h3>
+<p>goodo shows events next to your tasks. Tap an event to see and change its time, location (with a small map), alerts, repeat, calendar and note. Choose which calendars are visible in <strong>Settings › Calendar &amp; day timeline</strong>.</p>
+<hr />
+<h2 id="p-faster-natural-language-actions-templates">5. Faster: natural language, actions, templates</h2>
+<h3>Natural language</h3>
+<p>In the add field goodo understands:</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>today</code>, <code>tod</code>, <code>tomorrow</code>, <code>tom</code>, <code>fri</code>, <code>11/12</code>, <code>2026-01-27</code>, <code>jan 27</code>, <code>27th</code></td>
+<td>due date</td>
+</tr>
+<tr>
+<td><code>next friday</code>, <code>next week</code>, <code>next month</code>, <code>this weekend</code>, <code>next weekday</code></td>
+<td>due date</td>
+</tr>
+<tr>
+<td><code>end of month</code>, <code>mid january</code>, <code>3rd friday jan</code>, <code>later this week</code></td>
+<td>due date</td>
+</tr>
+<tr>
+<td><code>christmas</code>, <code>new year eve</code>, <code>valentine</code>, <code>6 weeks before 21 jul</code></td>
+<td>due date</td>
+</tr>
+<tr>
+<td><code>8:15</code>, <code>at 6pm</code>, <code>9:30 am</code>, <code>noon</code></td>
+<td>time</td>
+</tr>
+<tr>
+<td><code>in the morning</code>, <code>tomorrow evening</code>, <code>tom afternoon</code></td>
+<td>time of day (9, 14, 19)</td>
+</tr>
+<tr>
+<td><code>in 3 days</code>, <code>in 20 min</code>, <code>+5 days</code></td>
+<td>relative date</td>
+</tr>
+<tr>
+<td><code>someday</code>, <code>no date</code></td>
+<td>no due date</td>
+</tr>
+<tr>
+<td><code>from mon</code>, <code>from 3pm</code></td>
+<td>start date</td>
+</tr>
+<tr>
+<td><code>daily</code>, <code>every week</code>, <code>monthly</code>, <code>every quarter</code>, <code>yearly</code></td>
+<td>repeat</td>
+</tr>
+<tr>
+<td><code>every 3 days</code>, <code>every other week</code>, <code>every 2 months</code></td>
+<td>repeat with interval</td>
+</tr>
+<tr>
+<td><code>every mon, wed and fri</code>, <code>every weekend</code>, <code>every workday</code></td>
+<td>repeat on weekdays</td>
+</tr>
+<tr>
+<td><code>every 1st</code>, <code>every 2, 15, 27</code>, <code>every last day</code></td>
+<td>repeat on days of the month</td>
+</tr>
+<tr>
+<td><code>every first monday</code>, <code>every last workday</code></td>
+<td>repeat on the nth day</td>
+</tr>
+<tr>
+<td><code>every fri at 8pm starting dec 1 until jan 31</code>, <code>every day for 3 weeks</code></td>
+<td>with time, start and end</td>
+</tr>
+<tr>
+<td><code>every! 2 weeks</code>, <code>after 10 days</code></td>
+<td>repeat from completion date</td>
+</tr>
+<tr>
+<td><code>p1</code>…<code>p4</code></td>
+<td>priority</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>full-screen alarm</td>
+</tr>
+<tr>
+<td><code>~30m</code>, <code>~1h</code></td>
+<td>duration</td>
+</tr>
+<tr>
+<td><code>#tag</code></td>
+<td>tag</td>
+</tr>
+<tr>
+<td><code>@List</code></td>
+<td>list</td>
+</tr>
+</tbody>
+</table>
+<p>It also works in Polish (<code>jutro</code>, <code>co tydzień</code>, <code>za 2 h</code>). Add your own words in <strong>Settings › Natural language</strong>, e.g. "morning" = 8:00. Tapping a highlighted part turns off its recognition.</p>
+<h3>Quick actions</h3>
+<p>An action is a set of changes applied with one tap, e.g. "Tomorrow morning" = tomorrow at 9:00, or "Weekend". Actions appear in the task window, when adding, in the press-and-hold menu and in swipes. Create your own in <strong>Settings › Quick actions</strong>.</p>
+<h3>Selecting many tasks</h3>
+<p>Menu in the top-right corner › <strong>Select tasks</strong>. The bottom bar then lets you apply an action to all of them at once.</p>
+<h3>Swipes</h3>
+<p>Swipe a task left or right to complete it, delete it or run an action. Choose what each swipe does in <strong>Settings › Swipes</strong>. "Progressive" mode works like this: the further you swipe, the further the action.</p>
+<h3>Templates</h3>
+<p>A template is a ready-made task or set of tasks you insert in one go, e.g. "Packing for a trip". Manage them in <strong>Settings › Templates</strong> and insert them from ★.</p>
+<h3>Favorites</h3>
+<p>★ above the bottom bar opens your favorite lists, filters and templates.</p>
+<hr />
+<h2 id="p-notifications-and-alarms">6. Notifications and alarms</h2>
+<h3>Reminders</h3>
+<p>A task with a time sends a notification. From the notification you can check the task off or snooze it ("Later").</p>
+<h3>Repeating notifications</h3>
+<p>goodo can repeat the notification until you check the task off: <strong>Settings › goodo notifications › Repeating</strong>.</p>
+<h3>Full-screen alarm</h3>
+<p>Turn on <strong>Alarm</strong> in the task window or add <code>!</code> when adding. At the set time an alarm rings like an alarm clock. It has <strong>Done</strong> (checks the task off) and <strong>Snooze</strong> buttons. To test it: <strong>Settings › Alarms › Test: alarm in 10 s</strong>.</p>
+<h3>Lock Screen and Dynamic Island</h3>
+<p>A <strong>Live Activity</strong> shows today's tasks on the Lock Screen and in the Dynamic Island. You can check them off there without unlocking the phone. Settings: <strong>Settings › Lock Screen (Live Activity)</strong>.</p>
+<h3>Badge</h3>
+<p>A number on the goodo icon, e.g. today's tasks or only overdue ones: <strong>Settings › App icon badge</strong>.</p>
+<hr />
+<h2 id="p-appearance">7. Appearance</h2>
+<h3>Themes</h3>
+<p>Several built-in themes (e.g. Dracula, Phosphor, Graphite) with a live preview. Your own theme: <strong>Settings › Theme colors › Save as new theme</strong>.</p>
+<h3>App icon</h3>
+<p>More icons in <strong>Settings › App icon</strong>. Some unlock as you level up.</p>
+<h3>Task row</h3>
+<p>Choose what shows under the title and in what order: list, due date, tags, note and link preview, photos. Also the number of title lines, a divider between tasks and text size: <strong>Settings › Task row</strong>.</p>
+<h3>Language</h3>
+<p>Polish or English: <strong>iOS Settings › goodo › Language</strong>.</p>
+<hr />
+<h2 id="p-outside-the-app">8. Outside the app</h2>
+<h3>Widgets</h3>
+<p>Press and hold the Home Screen › <strong>+</strong> › goodo. You can choose:</p>
+<ul>
+<li><strong>Task list</strong> — any list or filter, optionally with a second line of details;</li>
+<li><strong>Two columns</strong> and <strong>List with calendar</strong>;</li>
+<li><strong>Week</strong> and <strong>Month calendar</strong>;</li>
+<li><strong>goodo shortcuts</strong> — quick add, search, Today;</li>
+<li><strong>Progress</strong> — level, weekly chart and activity map.</li>
+</ul>
+<p>The <strong>+</strong> button in a widget opens adding in goodo or your own Shortcut. Large widgets also have a full-screen version (iOS 27).</p>
+<h3>Shortcuts, Siri and the Action button</h3>
+<p>The Shortcuts app has goodo actions: Add task, Add several tasks, Tasks for today, Search tasks, Show list, Open Today, Open list and more. For the Action button: <strong>iOS Settings › Action Button › Shortcut › goodo › Add task</strong>. Press and hold the button to dictate a task without opening the app.</p>
+<h3>Share to goodo</h3>
+<p>In Safari, Mail or Notes: <strong>Share › goodo</strong>. The page title becomes the task, and the link goes into the task.</p>
+<h3>Import from Todoist</h3>
+<p><strong>Settings › Import from Todoist</strong>. In Todoist on the web, download a backup (<strong>Settings › Backups</strong>, a ZIP file) or export a project as CSV, save the file in the Files app and pick it in goodo.</p>
+<ul>
+<li>Each project becomes a list: Inbox goes to the goodo Inbox, a project with the same name as one of your lists joins it, the rest create new lists.</li>
+<li>Sections, sub-tasks (as a checklist), labels (as tags), priorities, recurring due dates, deadlines, durations, descriptions and comments come along.</li>
+<li>A due date goodo can't understand is kept in the task's note.</li>
+<li><strong>Skip duplicates</strong> won't add a task that's already on the list.</li>
+</ul>
+<h3>goodo links (URL scheme)</h3>
+<ul>
+<li><code>goodo://add</code> — add a task</li>
+<li><code>goodo://search</code> — search</li>
+<li><code>goodo://open?ref=tab:today</code> — the Today screen</li>
+<li><code>goodo://task?id=…</code> — a specific task</li>
+</ul>
+<h3>Progress and reports</h3>
+<ul>
+<li><strong>Progress</strong> — points for completed tasks, levels, a daily goal and streaks. You can turn it off with one switch.</li>
+<li><strong>Reports</strong> — a summary of the week, month or year, with export to PDF and Markdown.</li>
+</ul>
+<h3>Privacy and sync</h3>
+<p>Tasks live in iCloud Reminders and sync through Apple. goodo's settings (themes, filters, list sections) stay on the device. The exception: which section a task is in is saved in the task itself.</p>
+<hr />
+<h2 id="p-help">Help</h2>
+<ul>
+<li><strong>What's New</strong> — the list of changes: <strong>Settings › What's New</strong>.</li>
+<li><strong>Suggestion or bug</strong> — <strong>Settings › Send feedback or report a bug</strong> opens an email with the app and system versions.</li>
+</ul>
+  </article>
+  <footer>
+    <a href="mailto:dev.goo.apps@gmail.com">dev.goo.apps@gmail.com</a>
+    <a href="version-history.html">Version History</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </footer>
+  <p class="copy">© 2026 gooapps · Michał Gumienny</p>
+</div>
+</body>
+</html>
